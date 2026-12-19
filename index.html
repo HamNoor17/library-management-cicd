@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>University Portal</title>
+  <title>Online Library Management</title>
   <style>
     body {
       font-family: Verdana, sans-serif;
@@ -33,6 +33,18 @@
     nav a:hover {
       text-decoration: underline;
     }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background: #e8f5e9;
+    }
     footer {
       margin-top: 40px;
       padding-top: 10px;
@@ -44,49 +56,37 @@
 </head>
 <body>
 
-  <h1>University Portal</h1>
-  <p>Welcome to the Cloud Computing practical website.</p>
+  <h1>Online Library Management</h1>
 
   <nav>
-    <a href="#department">Department</a>
-    <a href="#services">Student Services</a>
-    <a href="#registration">Student Registration</a>
-    <a href="#academics">Academic Departments</a>
-    <a href="#contact">Contact Us</a>
+    <a href="#home">Home</a>
+    <a href="#books">Available Books</a>
+    <a href="#contact">Contact</a>
   </nav>
 
-  <section id="department">
-    <h2>Department of Computer Science</h2>
-    <p>Learning cloud technologies through practical activities.</p>
+  <section id="home">
+    <h2>Home</h2>
+    <p>Welcome to our online library. Browse the available books and contact us for help.</p>
   </section>
 
-  <section id="services">
-    <h2>Student Services</h2>
-    <p>Support for registration, advising and student activities.</p>
-  </section>
-
-  <section id="registration">
-    <h2>Student Registration</h2>
-    <p>New students can register for courses at the start of each semester.</p>
-  </section>
-
-  <section id="academics">
-    <h2>Academic Departments</h2>
-    <ul>
-      <li>Computer Science</li>
-      <li>Software Engineering</li>
-      <li>Information Technology</li>
-    </ul>
+  <section id="books">
+    <h2>Available Books</h2>
+    <table>
+      <tr><th>Title</th><th>Author</th><th>Status</th></tr>
+      <tr><td>Cloud Computing Basics</td><td>A. Khan</td><td>Available</td></tr>
+      <tr><td>Introduction to Networking</td><td>S. Ahmed</td><td>Available</td></tr>
+      <tr><td>Python Programming</td><td>R. Ali</td><td>Available</td></tr>
+    </table>
   </section>
 
   <section id="contact">
-    <h2>Contact Us</h2>
-    <p>Email: info@university.edu</p>
+    <h2>Contact</h2>
+    <p>Email: library@example.com</p>
     <p>Phone: +92 000 0000000</p>
   </section>
 
   <footer>
-    <p>&copy; 2026 Department of Computer Science</p>
+    <p>&copy; 2026 Online Library Management</p>
   </footer>
 
 </body>
